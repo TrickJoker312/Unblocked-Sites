@@ -120,7 +120,10 @@ LAST UPDATED: 4/2/2024
 - https://us2.noblo.cc/
 - https://g.noblo.cc/
 - https://bhij.w3spaces.com/
-- https://monkey3three.github.io/unblocked88.github.io/
+- https://monkey3three.com/
+- https://mathnotes.us.to/
+- https://learnmaths.chickenkiller.com/
+- https://monk.root.sx/
 - https://unblockedhaven.games/games?unlock
 - https://mgalternative.github.io/
 - https://mathgames67.github.io/
